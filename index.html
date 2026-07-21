@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz App</title>
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <!-- 1. Halaman Start -->
+        <div id="start-screen" class="screen active">
+            <h1>Ready for the Challenge?</h1>
+            <p>Test your web development knowledge with this quick quiz.</p>
+            <button id="start-btn" class="btn-main">Start Quiz</button>
+        </div>
+
+        <!-- 2. Halaman Kuis (Pertanyaan & Pilihan) -->
+        <div id="quiz-screen" class="screen">
+            <header class="quiz-header">
+                <div class="progress-text">Question <span id="current-question">1</span> of <span id="total-questions">5</span></div>
+                <div class="timer-box">⏳ <span id="time-left">60</span>s</div>
+            </header>
+
+            <!-- Indikator Bar Waktu -->
+            <div class="timer-bar-container">
+                <div id="timer-bar" class="timer-bar"></div>
+            </div>
+
+            <h2 id="question-text">Loading question...</h2>
+
+            <div id="options-container" class="options-grid">
+                <!-- Pilihan jawaban akan diinjeksi lewat JS -->
+            </div>
+
+            <button id="next-btn" class="btn-main hide">Next Question</button>
+        </div>
+
+        <!-- 3. Halaman Skor Akhir -->
+        <div id="result-screen" class="screen">
+            <h1>Quiz Completed!</h1>
+            <div class="score-box">
+                <p>Your Final Score</p>
+                <h2 id="final-score">0</h2>
+            </div>
+            <p id="result-message">Good effort!</p>
+            <button id="restart-btn" class="btn-main">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
